@@ -1,6 +1,6 @@
 Welcome to the ultimate-djs-template wiki!
 
-ℹ️ [About](FiveSquareCo/ultimate-djs-template/wiki/About)
+ℹ️ [About](/About)
 ---
 ⚒️ [Setup](FiveSquareCo/ultimate-djs-template/wiki/Setup)
 ---
