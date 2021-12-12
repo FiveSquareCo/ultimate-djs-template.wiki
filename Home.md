@@ -1,12 +1,12 @@
 Welcome to the ultimate-djs-template wiki!
 
-ℹ️ About
+ℹ️ [About](FiveSquareCo/ultimate-djs-template/wiki/About)
 ---
-⚒️ Setup
+⚒️ [Setup](FiveSquareCo/ultimate-djs-template/wiki/Setup)
 ---
-💥 Contribution Guide
+💥 [Contribution Guide](FiveSquareCo/ultimate-djs-template/wiki/Contribution-Guide)
 ---
-⚠️ Troubleshooting
+⚠️ [Troubleshooting](FiveSquareCo/ultimate-djs-template/wiki/Troubleshooting)
 ---
-🤝 Getting Help
+🤝 [Getting Help](FiveSquareCo/ultimate-djs-template/wiki/help)
 ---
