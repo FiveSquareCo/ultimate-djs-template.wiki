@@ -9,3 +9,4 @@ Welcome to the ultimate-djs-template wiki!
 ⚠️ Troubleshooting
 ---
 🤝 Getting Help
+---
